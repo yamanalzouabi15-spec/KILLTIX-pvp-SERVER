@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>KillTix PvP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: radial-gradient(circle at top, #2b6fff 0, #050816 55%, #02030a 100%);
+      color: white;
+      min-height: 100vh;
+      padding: 30px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .wrapper { width: 1100px; max-width: 100%; }
+
+    .top-bar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 25px;
+    }
+
+    .logo-circle {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #4fd1ff, #2563eb);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: 700;
+      font-size: 20px;
+    }
+
+    .logo-text {
+      font-weight: 700;
+      font-size: 18px;
+      letter-spacing: 1px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 2fr 1.3fr;
+      grid-template-rows: auto auto;
+      gap: 20px;
+    }
+
+    .card {
+      background: rgba(10, 15, 40, 0.9);
+      border-radius: 18px;
+      padding: 20px;
+      border: 1px solid rgba(255,255,255,0.08);
+      box-shadow: 0 18px 40px rgba(0,0,0,0.5);
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 11px;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.08);
+      margin-bottom: 10px;
+    }
+
+    .card-title {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .card-subtitle {
+      font-size: 13px;
+      opacity: 0.8;
+      margin-bottom: 12px;
+    }
+
+    .store-image-placeholder {
+      margin-top: 10px;
+      height: 180px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #22c55e, #0ea5e9);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 14px;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    .btn {
+      margin-top: 12px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      background: #22c55e;
+      color: #020617;
+      text-decoration: none;
+      display: inline-flex;
+      justify-content: center;
+    }
+
+    .btn:hover { background: #16a34a; }
+
+    .field { margin-top: 10px; }
+
+    .field-label {
+      font-size: 11px;
+      opacity: 0.7;
+      margin-bottom: 4px;
+    }
+
+    .field-box {
+      background: rgba(15,23,42,0.9);
+      border-radius: 10px;
+      padding: 8px 10px;
+      border: 1px solid rgba(148,163,184,0.5);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .copy-btn {
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: #22c55e;
+      border: none;
+      cursor: pointer;
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    .copy-btn:hover { background: #16a34a; }
+
+    /* 3D Cube */
+    .cube-container {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .cube {
+      width: 80px;
+      height: 80px;
+      background: linear-gradient(135deg, #4f46e5, #3b82f6);
+      border-radius: 10px;
+      cursor: pointer;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: 700;
+      transition: 0.2s;
+    }
+
+    .cube:hover {
+      transform: scale(1.1) rotate(5deg);
+      background: linear-gradient(135deg, #6366f1, #60a5fa);
+    }
+
+    #viewer-count {
+      margin-top: 10px;
+      text-align: center;
+      font-size: 14px;
+      opacity: 0.9;
+    }
+
+    @media (max-width: 800px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrapper">
+
+    <div class="top-bar">
+      <div class="logo-circle">K</div>
+      <div class="logo-text">KILLTIX.ATERNOS.ME</div>
+    </div>
+
+    <div class="grid">
+
+      <!-- STORE -->
+      <div class="card">
+        <div class="tag">Store</div>
+        <div class="card-title">Support KillTix PvP</div>
+        <div class="card-subtitle">Ranks, kits, and more coming soon.</div>
+
+        <div class="store-image-placeholder" style="padding:0;">
+          <img src="https://uploads.onecompiler.io/44dkmuyjp/44dkkfyuc/1000002252.png" 
+               style="width:100%; height:180px; object-fit:cover; border-radius:14px;">
+        </div>
+      </div>
+
+      <!-- WEBSITE + FOLLOW BUTTON -->
+      <div class="card">
+        <div class="tag">Website</div>
+        <div class="card-title">KillTix Web game</div>
+        <div class="card-subtitle">Click below to open the KillTix game.</div>
+
+        <a href="https://yamanalzouabi15-spec.github.io/KILLTIXforTHEend/" 
+           target="_blank" 
+           class="btn">
+          Open Website
+        </a>
+
+        <a href="https://github.com/yamanalzouabi15-spec" 
+           target="_blank" 
+           class="btn"
+           style="background:#3b82f6; color:white;">
+          Follow the server creator
+        </a>
+
+        <!-- Cube -->
+        <div class="cube-container">
+          <div class="cube" onclick="showViews()">View</div>
+        </div>
+        <div id="viewer-count"></div>
+      </div>
+
+      <!-- STATS -->
+      <div class="card">
+        <div class="tag">Stats</div>
+        <div class="card-title">Server Info</div>
+        <div class="card-subtitle">
+          • PvP Server<br>
+          • Version: 1.20+<br>
+          
+          • playing on console ask me on github yamanalzouabi15-spec 
+          • YOU CAN PLAY IN EROUPA AND ASIA IT,S OPENING 18:00 TO 19:00 IN THE FRIDAY SATURDAY AND SUNDAY 13:00 20:00
+
+        </div>
+      </div>
+
+      <!-- JOIN -->
+      <div class="card">
+        <div class="tag">How To Join</div>
+        <div class="card-title">Connect to the Server</div>
+
+        <div class="field">
+          <div class="field-label">Server Name</div>
+          <div class="field-box">KillTix PvP</div>
+        </div>
+
+        <div class="field">
+          <div class="field-label">Server Address</div>
+          <div class="field-box">
+            <span id="server-ip">killtix.aternos.me</span>
+            <button class="copy-btn" onclick="copyIP()">Copy</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <div class="field-label">Server Port (Bedrock)</div>
+          <div class="field-box">
+            <span id="server-port">12669</span>
+            <button class="copy-btn" onclick="copyPort()">Copy</button>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    function copyIP() {
+      const ip = document.getElementById("server-ip").textContent;
+      navigator.clipboard.writeText(ip);
+      alert("Copied: " + ip);
+    }
+
+    function copyPort() {
+      const port = document.getElementById("server-port").textContent;
+      navigator.clipboard.writeText(port);
+      alert("Copied: " + port);
+    }
+
+    // Viewer counter
+    if (!localStorage.getItem("viewCount")) {
+      localStorage.setItem("viewCount", 0);
+    }
+
+    function showViews() {
+      let count = parseInt(localStorage.getItem("viewCount"));
+      count++;
+      localStorage.setItem("viewCount", count);
+
+      document.getElementById("viewer-count").textContent =
+        "People who viewed this page: " + count;
+    }
+  </script>
+
+</body>
+</html>
